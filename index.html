@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AWS File Validator</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Background Circles -->
+
+    <div class="circle one"></div>
+
+    <div class="circle two"></div>
+
+    <!-- Main Card -->
+
+    <div class="container">
+
+        <div class="logo">
+
+            <i class="fa-brands fa-aws"></i>
+
+        </div>
+
+        <h1>AWS File Validator</h1>
+
+        <p class="subtitle">
+
+            Securely upload only
+            <strong>.PDF</strong>
+            and
+            <strong>.TXT</strong>
+            files to Amazon S3.
+
+        </p>
+
+        <!-- Upload Area -->
+
+        <div class="upload-area"
+             id="uploadArea">
+
+            <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+
+            <h3>Drag & Drop File</h3>
+
+            <p>or</p>
+
+            <label
+                for="fileInput"
+                class="choose-btn">
+
+                Choose File
+
+            </label>
+
+            <input
+                type="file"
+                id="fileInput"
+                accept=".pdf,.txt"
+                hidden>
+
+            <div
+                id="selectedFile"
+                class="selected-file">
+
+                No file selected
+
+            </div>
+
+        </div>
+
+        <!-- Upload Button -->
+
+        <button
+            id="uploadBtn"
+            onclick="uploadFile()">
+
+            <i class="fa-solid fa-upload"></i>
+
+            Upload File
+
+        </button>
+
+        <!-- Loader -->
+
+        <div id="loader">
+
+            <div class="spinner"></div>
+
+            <p>Uploading file...</p>
+
+        </div>
+
+        <!-- Response -->
+
+        <div id="result"></div>
+
+    </div>
+
+    <!-- Footer -->
+
+    <footer>
+
+        Built with
+
+        <i class="fa-solid fa-heart"></i>
+
+        using
+
+        AWS Lambda • API Gateway • Amazon S3
+
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
